@@ -41,4 +41,5 @@ the root HTML files by hand.
 python -I tools/build_logo.py tools/wordmark.json brand
 ```
 
-Brand colour `#5E291D`; light tint `#D9A08C`; ink `#221A17`; stone `#F8F5F3`.
+Site colours follow the TrueMake brand guide v1.0: black `#111111`, grey `#77776F`,
+beige `#F4F1EA`, white `#FFFFFF`; small grey text `#5F5F58`. Font: Space Grotesk.
