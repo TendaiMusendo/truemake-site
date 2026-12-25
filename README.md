@@ -33,13 +33,15 @@ the root HTML files by hand.
 
 ## Logo
 
-`brand/` holds the logo files. `tools/build_logo.py` regenerates them from
-`tools/wordmark.json` (Bricolage Grotesque glyph outlines produced by
-`tools/wordmark.py` from the font file; needs `pip install fonttools`):
+`brand/` holds the three-bar logo, copied from the brand guide's own files. Use the
+files; never retype or redraw the wordmark.
 
-```
-python -I tools/build_logo.py tools/wordmark.json brand
-```
+| File | Use |
+|---|---|
+| `logo.svg`, `logo-mono.svg` | Black logo, on beige or white |
+| `logo-dark.svg` | White logo, on black |
+| `mark.svg` | The mark alone |
+| `favicon.svg` | App icon, for browser tabs |
 
 Site colours follow the TrueMake brand guide v1.0: black `#111111`, grey `#77776F`,
 beige `#F4F1EA`, white `#FFFFFF`; small grey text `#5F5F58`. One accent, ocean blue `#1F6078`
