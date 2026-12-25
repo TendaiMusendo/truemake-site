@@ -38,11 +38,12 @@ files; never retype or redraw the wordmark.
 
 | File | Use |
 |---|---|
-| `logo.svg`, `logo-mono.svg` | Black logo, on beige or white |
-| `logo-dark.svg` | White logo, on black |
+| `logo.svg` | Black logo with the ocean blue bar, on beige or white |
+| `logo-mono.svg` | The same with a grey bar, where blue is not wanted |
+| `logo-dark.svg` | White logo with the light ocean blue bar, on black |
 | `mark.svg` | The mark alone |
 | `favicon.svg` | App icon, for browser tabs |
 
-Site colours follow the TrueMake brand guide v1.0: black `#111111`, grey `#77776F`,
+Site colours follow the TrueMake brand guide v1.1: black `#111111`, grey `#77776F`,
 beige `#F4F1EA`, white `#FFFFFF`; small grey text `#5F5F58`. One accent, ocean blue `#1F6078`
-(`#8CC3D6` on black), for labels, links and bullets only. Font: Space Grotesk.
+(`#8CC3D6` on black), for the logo's bottom bar and small details only. Font: Space Grotesk.
