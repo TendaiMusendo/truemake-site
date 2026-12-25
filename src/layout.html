@@ -5,6 +5,7 @@
 <style>
   /* Multi-page site. Colours and font follow the TrueMake brand guide v1.0: black #111111,
      grey #77776F, beige #F4F1EA, white #FFFFFF, Space Grotesk only. 8px scale.
+     One quiet accent, ocean blue #1F6078 (#8CC3D6 on black): labels, links, bullets and "true." only.
      Brand grey is for graphics and large text; small grey text uses #5F5F58. Nothing below 13px.
      Type scale: 13 label · 14 small · 16 body · 21 h3 · 28–40 h2 · 40–64 display. */
   :root {
@@ -21,10 +22,11 @@
     --accent-bright: #F4F1EA;
     --accent-ink: #FFFFFF;
     --accent-soft: #F4F1EA;
-    --secondary: #5F5F58;
+    --ocean: #1F6078;
+    --secondary: var(--ocean);
     --band: #111111;
     --band-ink: #FFFFFF;
-    --band-label: #C6C4BE;
+    --band-label: #8CC3D6;
     --dark: #111111;
     --dark-2: #333331;
     --on-dark: #FFFFFF;
@@ -37,14 +39,14 @@
     :root:not([data-theme="light"]) {
       --bg: #111111; --surface: #1D1D1C; --surface-2: #1D1D1C; --fg: #FFFFFF; --muted: #C6C4BE;
       --border: rgb(119 119 111 / 0.45); --border-strong: #77776F; --accent: #FFFFFF; --accent-hover: #F4F1EA; --accent-bright: #F4F1EA;
-      --accent-ink: #111111; --accent-soft: #333331; --secondary: #C6C4BE; --band: #1D1D1C; --band-ink: #FFFFFF; --band-label: #C6C4BE; --dark: #1D1D1C; --dark-2: #333331;
+      --accent-ink: #111111; --accent-soft: #333331; --ocean: #8CC3D6; --secondary: var(--ocean); --band: #1D1D1C; --band-ink: #FFFFFF; --band-label: #8CC3D6; --dark: #1D1D1C; --dark-2: #333331;
       --on-dark: #FFFFFF; --on-dark-muted: #C6C4BE; color-scheme: dark;
     }
   }
   :root[data-theme="dark"] {
     --bg: #111111; --surface: #1D1D1C; --surface-2: #1D1D1C; --fg: #FFFFFF; --muted: #C6C4BE;
       --border: rgb(119 119 111 / 0.45); --border-strong: #77776F; --accent: #FFFFFF; --accent-hover: #F4F1EA; --accent-bright: #F4F1EA;
-      --accent-ink: #111111; --accent-soft: #333331; --secondary: #C6C4BE; --band: #1D1D1C; --band-ink: #FFFFFF; --band-label: #C6C4BE; --dark: #1D1D1C; --dark-2: #333331;
+      --accent-ink: #111111; --accent-soft: #333331; --ocean: #8CC3D6; --secondary: var(--ocean); --band: #1D1D1C; --band-ink: #FFFFFF; --band-label: #8CC3D6; --dark: #1D1D1C; --dark-2: #333331;
       --on-dark: #FFFFFF; --on-dark-muted: #C6C4BE; color-scheme: dark;
   }
 
@@ -62,7 +64,7 @@
   .label, .sec-head .label, .page-head .label, .hook .label { font-family: var(--display); font-weight: 500; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--secondary); }
   .muted { color: var(--muted); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
-  .link { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+  .link { color: var(--ocean); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
   .link:hover { text-decoration-thickness: 2px; }
 
   .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 24px; border-radius: 8px; font-family: var(--display); font-weight: 500; font-size: 16px; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background var(--ease), border-color var(--ease), color var(--ease), transform var(--ease); }
@@ -95,7 +97,7 @@
   /* Page openers */
   .hook { padding-block: 96px 64px; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: end; }
   .hook h1 { font-size: clamp(40px, 6vw, 72px); }
-  .hook h1 .true, .page-head h1 .true { color: var(--grey); }
+  .hook h1 .true, .page-head h1 .true { color: var(--ocean); }
   .hook .side { display: grid; gap: 24px; }
   .hook .side p { font-size: 19px; color: var(--muted); max-width: 30em; }
   .hook .actions { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -133,7 +135,7 @@
   .summary:hover { border-color: var(--accent); transform: translateY(-2px); }
   .summary h3 { font-size: 21px; }
   .summary p { color: var(--muted); font-size: 16px; }
-  .summary .more { color: var(--accent); font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
+  .summary .more { color: var(--ocean); font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
   .summary.wide { grid-column: 1 / -1; border-color: var(--border-strong); }
   @media (max-width: 760px) { .summaries { grid-template-columns: 1fr; } }
 
@@ -146,7 +148,7 @@
   .make p { color: var(--muted); font-size: 16px; }
   .make ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 15px; color: var(--muted); }
   .make li { display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 8px; align-items: baseline; }
-  .make li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--grey); transform: translateY(-2px); }
+  .make li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ocean); transform: translateY(-2px); }
   .make.wide { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 32px; }
   .make.wide > :first-child, .make.wide h3, .make.wide .outcome { grid-column: 1 / -1; }
   @media (max-width: 860px) { .makes { grid-template-columns: 1fr; } .make.wide { grid-template-columns: 1fr; } }
@@ -206,7 +208,7 @@
   .sheet div.row { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; padding: 12px 24px; border-top: 1px solid var(--border); }
   .sheet dt { font-family: var(--display); font-weight: 500; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding-top: 4px; }
   .sheet dd { margin: 0; }
-  .sheet a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .sheet a { color: var(--ocean); text-decoration: underline; text-underline-offset: 3px; }
   @media (max-width: 860px) { .person { grid-template-columns: 1fr; } }
 
   /* Contact */

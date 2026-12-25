@@ -42,4 +42,5 @@ python -I tools/build_logo.py tools/wordmark.json brand
 ```
 
 Site colours follow the TrueMake brand guide v1.0: black `#111111`, grey `#77776F`,
-beige `#F4F1EA`, white `#FFFFFF`; small grey text `#5F5F58`. Font: Space Grotesk.
+beige `#F4F1EA`, white `#FFFFFF`; small grey text `#5F5F58`. One accent, ocean blue `#1F6078`
+(`#8CC3D6` on black), for labels, links and bullets only. Font: Space Grotesk.
